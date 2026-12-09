@@ -169,6 +169,7 @@ See the [How-to Use LMOD]({%link docs/software/how-to_use_lmod.md %}) page for m
 | `ior` | `4.0.0` |
 | `issm` | `4.21`<br>`4.24` |
 | `itksnap` | `3.6.0` |
+| `jags` | `4.3.2` |
 | `java` | `1.8.0`<br>`17.0.10` |
 | `jq` | `1.6` |
 | `julia` | `0.6.2`<br>`1.1.1`<br>`1.10.3`<br>`1.3.1`<br>`1.5.1`<br>`1.6.3`<br>`1.8.5` |
